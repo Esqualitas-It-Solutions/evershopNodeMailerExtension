@@ -1,0 +1,15 @@
+{
+  "name": "@evershop/productComment",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "compile": "tsc && copyfiles -u 1 \"src/**/*.{graphql,scss,json}\" dist"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "nodemailer": "^11.4.1"
+  }
+}
